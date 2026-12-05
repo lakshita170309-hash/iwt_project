@@ -29,7 +29,7 @@ Instead of searching across multiple websites, students can use ElevateX as a st
 
 1. Clone this repository:
    
-   git clone https://github.com/hitika778/ElevateX-IWT-PROJECT.git
+   git clone https://github.com/lakshita170309-hash/iwt_project.git
 
 2. Open the project folder.
 
